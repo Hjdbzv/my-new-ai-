@@ -1,0 +1,6 @@
+{
+  "name": "Clarity",
+  "description": "A thoughtful, safeguarded AI workspace for writing, coding, research, and interactive artifacts.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
